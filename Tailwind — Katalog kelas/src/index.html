@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Kelas — Tailwind CSS v4</title>
+  <link rel="stylesheet" href="./output.css">
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 antialiased">
+  <div class="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
+    <!-- Hero Section -->
+    <header class="mb-10 rounded-2xl bg-gradient-to-r from-slate-900 via-indigo-950 to-indigo-800 p-8 text-white shadow-lg sm:p-10">
+      <span class="mb-3 inline-block rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-indigo-100">
+        Program Pelatihan Kampus 2026
+      </span>
+      <h1 class="mb-3 text-3xl font-bold tracking-tight sm:text-4xl">
+        Katalog Kelas Pengembangan Web
+      </h1>
+      <p class="mb-6 max-w-2xl text-base leading-relaxed text-indigo-100 sm:text-lg">
+        Pilih kelas praktikum terstruktur mulai dari HTML semantik, tata letak
+        CSS modern, hingga Tailwind CSS dan JavaScript interaktif bersama mentor.
+      </p>
+      <a
+        href="#info-pendaftaran"
+        class="inline-block rounded-xl bg-white px-5 py-3 text-sm font-semibold text-indigo-900 shadow-sm transition hover:bg-indigo-50"
+      >
+        Lihat Info Pendaftaran
+      </a>
+    </header>
+
+    <!-- Katalog 6 Kelas (Grid Mobile-First: 1 -> sm:2 -> lg:3) -->
+    <main>
+      <div class="mb-6 flex items-center justify-between">
+        <h2 class="text-xl font-bold text-slate-900 sm:text-2xl">Daftar Kelas Tersedia</h2>
+        <span class="rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700">
+          6 Kelas Aktif
+        </span>
+      </div>
+
+      <section aria-label="Daftar kelas" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Kelas 1 -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+          <div>
+            <div class="mb-4 flex items-center justify-between gap-2">
+              <span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">
+                Pemula
+              </span>
+              <span class="text-xs font-medium text-slate-500">Durasi: 8 Jam</span>
+            </div>
+            <h3 class="mb-2 text-lg font-bold text-slate-900">
+              HTML5 Semantik &amp; Aksesibilitas
+            </h3>
+            <p class="mb-6 text-sm leading-relaxed text-slate-600">
+              Mempelajari struktur dokumen web yang benar menggunakan tag semantik,
+              tabel terstruktur, dan formulir dengan validasi bawaan HTML.
+            </p>
+          </div>
+          <a
+            href="#info-pendaftaran"
+            class="inline-block w-full rounded-xl bg-indigo-600 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-indigo-700"
+          >
+            Info Pendaftaran
+          </a>
+        </article>
+
+        <!-- Kelas 2 -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+          <div>
+            <div class="mb-4 flex items-center justify-between gap-2">
+              <span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
+                Pemula
+              </span>
+              <span class="text-xs font-medium text-slate-500">Durasi: 10 Jam</span>
+            </div>
+            <h3 class="mb-2 text-lg font-bold text-slate-900">
+              CSS Dasar &amp; Box Model
+            </h3>
+            <p class="mb-6 text-sm leading-relaxed text-slate-600">
+              Menguasai selector, tipografi, warna, padding, border, box-sizing,
+              dan teknik positioning untuk membangun komponen kartu yang rapi.
+            </p>
+          </div>
+          <a
+            href="#info-pendaftaran"
+            class="inline-block w-full rounded-xl bg-indigo-600 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-indigo-700"
+          >
+            Info Pendaftaran
+          </a>
+        </article>
+
+        <!-- Kelas 3 -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+          <div>
+            <div class="mb-4 flex items-center justify-between gap-2">
+              <span class="rounded-full bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-700">
+                Menengah
+              </span>
+              <span class="text-xs font-medium text-slate-500">Durasi: 12 Jam</span>
+            </div>
+            <h3 class="mb-2 text-lg font-bold text-slate-900">
+              CSS Grid &amp; Layout Responsif
+            </h3>
+            <p class="mb-6 text-sm leading-relaxed text-slate-600">
+              Mendesain galeri dan tata letak multi-kolom adaptif dengan Grid,
+              Flexbox, media query, serta animasi transisi yang halus.
+            </p>
+          </div>
+          <a
+            href="#info-pendaftaran"
+            class="inline-block w-full rounded-xl bg-indigo-600 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-indigo-700"
+          >
+            Info Pendaftaran
+          </a>
+        </article>
+
+        <!-- Kelas 4 -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+          <div>
+            <div class="mb-4 flex items-center justify-between gap-2">
+              <span class="rounded-full bg-purple-50 px-3 py-1 text-xs font-semibold text-purple-700">
+                Menengah
+              </span>
+              <span class="text-xs font-medium text-slate-500">Durasi: 10 Jam</span>
+            </div>
+            <h3 class="mb-2 text-lg font-bold text-slate-900">
+              Tailwind CSS v4 Utility-First
+            </h3>
+            <p class="mb-6 text-sm leading-relaxed text-slate-600">
+              Membangun antarmuka modern secara cepat menggunakan utility class
+              Tailwind v4, konfigurasi CLI build, dan breakpoint mobile-first.
+            </p>
+          </div>
+          <a
+            href="#info-pendaftaran"
+            class="inline-block w-full rounded-xl bg-indigo-600 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-indigo-700"
+          >
+            Info Pendaftaran
+          </a>
+        </article>
+
+        <!-- Kelas 5 -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+          <div>
+            <div class="mb-4 flex items-center justify-between gap-2">
+              <span class="rounded-full bg-rose-50 px-3 py-1 text-xs font-semibold text-rose-700">
+                Menengah
+              </span>
+              <span class="text-xs font-medium text-slate-500">Durasi: 14 Jam</span>
+            </div>
+            <h3 class="mb-2 text-lg font-bold text-slate-900">
+              JavaScript DOM &amp; Interaktivitas
+            </h3>
+            <p class="mb-6 text-sm leading-relaxed text-slate-600">
+              Menghubungkan logika JavaScript ke elemen halaman untuk menangani
+              event pengguna, validasi dinamis, dan pembaruan antarmuka.
+            </p>
+          </div>
+          <a
+            href="#info-pendaftaran"
+            class="inline-block w-full rounded-xl bg-indigo-600 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-indigo-700"
+          >
+            Info Pendaftaran
+          </a>
+        </article>
+
+        <!-- Kelas 6 -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+          <div>
+            <div class="mb-4 flex items-center justify-between gap-2">
+              <span class="rounded-full bg-cyan-50 px-3 py-1 text-xs font-semibold text-cyan-700">
+                Lanjutan
+              </span>
+              <span class="text-xs font-medium text-slate-500">Durasi: 16 Jam</span>
+            </div>
+            <h3 class="mb-2 text-lg font-bold text-slate-900">
+              Proyek Akhir Portofolio Web
+            </h3>
+            <p class="mb-6 text-sm leading-relaxed text-slate-600">
+              Mengintegrasikan seluruh materi HTML, CSS, Tailwind, dan JavaScript
+              menjadi aplikasi portofolio siap publikasi dan ulasan mentor.
+            </p>
+          </div>
+          <a
+            href="#info-pendaftaran"
+            class="inline-block w-full rounded-xl bg-indigo-600 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-indigo-700"
+          >
+            Info Pendaftaran
+          </a>
+        </article>
+      </section>
+
+      <!-- Bagian Informasi Pendaftaran -->
+      <section
+        id="info-pendaftaran"
+        class="mt-12 rounded-2xl border border-indigo-200 bg-white p-6 shadow-sm sm:p-8"
+      >
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <span class="mb-1 inline-block text-xs font-bold uppercase tracking-wider text-indigo-600">
+              Informasi Pendaftaran
+            </span>
+            <h2 class="mb-2 text-2xl font-bold text-slate-900">
+              Cara Mendaftar Kelas
+            </h2>
+            <p class="max-w-2xl text-sm leading-relaxed text-slate-600">
+              Pendaftaran dibuka setiap Senin–Jumat pukul 08.00–16.00 WIB di
+              Sekretariat Lab Sistem Informasi atau melalui surel resmi panitia
+              di <strong class="text-slate-900">pendaftaran@kampus.ac.id</strong>.
+            </p>
+          </div>
+          <div class="shrink-0 rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm text-slate-700">
+            <p class="font-semibold text-slate-900">Biaya Mahasiswa:</p>
+            <p>Gratis (Program MBKM / Internal)</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mt-10 border-t border-slate-200 pt-6 text-center text-sm text-slate-500">
+      &copy; 2026 Katalog Kelas Kampus — Dibangun dengan Tailwind CSS v4
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,178 @@
+/* Pastikan padding dan border tidak membuat elemen melebihi lebar wadah */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Selector elemen */
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 2.5rem 1rem;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #0f172a;
+  background:
+    radial-gradient(circle at 15% 15%, #dbeafe 0%, transparent 45%),
+    radial-gradient(circle at 85% 85%, #e0e7ff 0%, transparent 45%),
+    #f8fafc;
+}
+
+h1 {
+  margin: 0 0 0.4rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: #0f172a;
+}
+
+img {
+  display: block;
+}
+
+/* Selector class untuk kontainer dan kartu */
+.wadah {
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+.kartu-mentor {
+  position: relative;
+  width: 100%;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  background-color: #ffffff;
+  overflow: hidden;
+  box-shadow:
+    0 20px 40px -15px rgba(15, 23, 42, 0.12),
+    0 4px 12px -2px rgba(15, 23, 42, 0.05);
+}
+
+.banner-kartu {
+  height: 108px;
+  width: 100%;
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #2563eb 100%);
+}
+
+/* Label Mentor di pojok kartu */
+.badge-mentor {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: inline-block;
+  padding: 5px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.isi-kartu {
+  padding: 0 24px 24px;
+}
+
+.kepala-kartu {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: -50px;
+  margin-bottom: 1.25rem;
+}
+
+.foto-mentor {
+  width: 96px;
+  height: 96px;
+  margin-bottom: 0.85rem;
+  border: 4px solid #ffffff;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.16);
+}
+
+.keahlian {
+  display: inline-block;
+  margin: 0;
+  padding: 4px 12px;
+  border: 1px solid #c7d2fe;
+  border-radius: 999px;
+  background-color: #eef2ff;
+  color: #3730a3;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+/* Area bio dengan tinggi terbatas dan gulir */
+.bio {
+  height: 168px;
+  overflow: auto;
+  margin-bottom: 1.35rem;
+  padding: 14px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background-color: #f8fafc;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+/* Selector descendant */
+.kartu-mentor .bio p {
+  margin: 0 0 0.8rem;
+  font-size: 0.93rem;
+  line-height: 1.65;
+  color: #475569;
+}
+
+.kartu-mentor .bio p:last-child {
+  margin-bottom: 0;
+}
+
+/* Kelompok tautan tindakan dengan Flexbox */
+.aksi {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.aksi a {
+  display: inline-block;
+  flex: 1 1 150px;
+  padding: 11px 18px;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.aksi a.btn-utama {
+  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+  border: 1px solid #1d4ed8;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+.aksi a.btn-utama:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+}
+
+.aksi a.btn-sekunder {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+}
+
+.aksi a.btn-sekunder:hover {
+  background-color: #f1f5f9;
+  border-color: #94a3b8;
+}
