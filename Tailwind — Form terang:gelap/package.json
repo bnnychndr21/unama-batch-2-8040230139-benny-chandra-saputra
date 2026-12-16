@@ -1,0 +1,14 @@
+{
+  "name": "tailwind-form-terang-gelap",
+  "version": "1.0.0",
+  "description": "Form pendaftaran bertema terang dan gelap menggunakan Tailwind CSS v4 dan @tailwindcss/forms",
+  "scripts": {
+    "build": "./node_modules/.bin/tailwindcss -i ./src/input.css -o ./src/output.css",
+    "start": "./node_modules/.bin/tailwindcss -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.0.0",
+    "@tailwindcss/forms": "^0.5.10",
+    "tailwindcss": "^4.0.0"
+  }
+}

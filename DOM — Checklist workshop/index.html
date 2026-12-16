@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checklist Persiapan Workshop — DOM &amp; Event</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wadah">
+    <header class="kepala">
+      <span class="lencana">Manajemen Persiapan</span>
+      <h1>Checklist Persiapan Workshop</h1>
+      <p class="subjudul">
+        Catat perlengkapan dan tugas persiapan sebelum acara workshop dimulai.
+      </p>
+    </header>
+
+    <section class="kartu" aria-label="Formulir dan daftar checklist">
+      <form id="form-checklist" class="form-tambah" novalidate>
+        <label for="input-item" class="sr-only">Nama item persiapan</label>
+        <input
+          type="text"
+          id="input-item"
+          placeholder="Contoh: Siapkan laptop"
+          autocomplete="off"
+        >
+        <button type="submit" class="btn-tambah">Tambah</button>
+      </form>
+      <p id="pesan-error" class="pesan-error" aria-live="polite" hidden></p>
+
+      <div class="bar-status">
+        <h2>Daftar Persiapan</h2>
+        <span id="penghitung-aktif" class="penghitung">0 aktif</span>
+      </div>
+
+      <p id="pesan-kosong" class="pesan-kosong">
+        Daftar persiapan masih kosong. Tambahkan item di atas.
+      </p>
+
+      <ul id="daftar-item" class="daftar-item"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

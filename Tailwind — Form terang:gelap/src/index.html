@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pendaftaran Terang &amp; Gelap — Tailwind CSS v4</title>
+  <link rel="stylesheet" href="./output.css">
+</head>
+<body class="min-h-screen bg-surface-light text-slate-900 antialiased transition-colors duration-200 dark:bg-surface-dark dark:text-slate-100">
+  <div class="mx-auto max-w-xl px-4 py-10 sm:px-6">
+    <header class="mb-6 flex items-center justify-between gap-4">
+      <div>
+        <span class="inline-block rounded-full bg-brand/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-brand dark:bg-indigo-500/20 dark:text-indigo-300">
+          Workshop Kampus 2026
+        </span>
+        <h1 class="mt-2 text-2xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
+          Formulir Pendaftaran
+        </h1>
+      </div>
+
+      <button
+        type="button"
+        id="theme-toggle"
+        class="rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 dark:focus-visible:ring-offset-slate-900"
+      >
+        Mode Gelap
+      </button>
+    </header>
+
+    <main class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-colors duration-200 dark:border-slate-800 dark:bg-slate-900 sm:p-8">
+      <form action="#" method="get" class="space-y-5">
+        <!-- Nama Lengkap -->
+        <div>
+          <label for="nama" class="mb-1.5 block text-sm font-semibold text-slate-800 dark:text-slate-200">
+            Nama Lengkap
+          </label>
+          <input
+            type="text"
+            id="nama"
+            name="nama"
+            placeholder="Contoh: Andi Saputra"
+            required
+            class="block w-full rounded-xl border-slate-300 bg-white text-slate-900 shadow-sm transition hover:border-slate-400 focus-visible:border-brand focus-visible:ring-2 focus-visible:ring-brand dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:placeholder-slate-400 dark:hover:border-slate-600"
+          >
+        </div>
+
+        <!-- Email dengan pesan bantuan dan gaya invalid: -->
+        <div>
+          <label for="email" class="mb-1.5 block text-sm font-semibold text-slate-800 dark:text-slate-200">
+            Alamat Email
+          </label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="andi@kampus.ac.id"
+            aria-describedby="email-bantuan"
+            required
+            class="block w-full rounded-xl border-slate-300 bg-white text-slate-900 shadow-sm transition hover:border-slate-400 focus-visible:border-brand focus-visible:ring-2 focus-visible:ring-brand invalid:border-rose-500 invalid:text-rose-700 invalid:focus-visible:ring-rose-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:placeholder-slate-400 dark:hover:border-slate-600 dark:invalid:border-rose-400 dark:invalid:text-rose-300"
+          >
+          <p id="email-bantuan" class="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
+            Gunakan email kampus atau email pribadi aktif (misalnya <code class="font-mono">andi@kampus.ac.id</code>).
+          </p>
+        </div>
+
+        <!-- Pilihan Kelas (satu opsi disabled karena kuota penuh) -->
+        <fieldset>
+          <legend class="mb-2 text-sm font-semibold text-slate-800 dark:text-slate-200">
+            Pilihan Kelas
+          </legend>
+          <div class="space-y-2.5">
+            <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 transition hover:border-brand/50 hover:bg-indigo-50/40 dark:border-slate-700 dark:bg-slate-800/70 dark:hover:border-indigo-500/60 dark:hover:bg-slate-800">
+              <input
+                type="radio"
+                name="kelas"
+                value="html-semantik"
+                required
+                class="text-brand focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 dark:border-slate-600 dark:bg-slate-700 dark:focus-visible:ring-offset-slate-900"
+              >
+              <span class="text-sm font-medium text-slate-800 dark:text-slate-200">
+                Kelas A — HTML Semantik &amp; Form
+              </span>
+            </label>
+
+            <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 transition hover:border-brand/50 hover:bg-indigo-50/40 dark:border-slate-700 dark:bg-slate-800/70 dark:hover:border-indigo-500/60 dark:hover:bg-slate-800">
+              <input
+                type="radio"
+                name="kelas"
+                value="tailwind-css"
+                class="text-brand focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 dark:border-slate-600 dark:bg-slate-700 dark:focus-visible:ring-offset-slate-900"
+              >
+              <span class="text-sm font-medium text-slate-800 dark:text-slate-200">
+                Kelas B — Tailwind CSS Lanjutan
+              </span>
+            </label>
+
+            <label class="flex cursor-not-allowed items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-100 px-4 py-3 opacity-60 dark:border-slate-800 dark:bg-slate-800/40">
+              <span class="flex items-center gap-3">
+                <input
+                  type="radio"
+                  name="kelas"
+                  value="uiux-penuh"
+                  disabled
+                  class="text-slate-400 disabled:cursor-not-allowed disabled:opacity-50 dark:border-slate-700 dark:bg-slate-800"
+                >
+                <span class="text-sm font-medium text-slate-500 dark:text-slate-400">
+                  Kelas C — Desain Sistem &amp; UI/UX
+                </span>
+              </span>
+              <span class="rounded-full bg-rose-100 px-2.5 py-0.5 text-xs font-semibold text-rose-700 dark:bg-rose-500/20 dark:text-rose-300">
+                Kuota Penuh
+              </span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Checkbox Persetujuan -->
+        <div class="flex items-start gap-3 pt-1">
+          <input
+            type="checkbox"
+            id="setuju"
+            name="setuju"
+            value="ya"
+            required
+            class="mt-0.5 rounded border-slate-300 text-brand focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 dark:border-slate-600 dark:bg-slate-800 dark:focus-visible:ring-offset-slate-900"
+          >
+          <label for="setuju" class="text-sm text-slate-700 dark:text-slate-300">
+            Saya menyetujui syarat, ketentuan, dan tata tertib peserta workshop.
+          </label>
+        </div>
+
+        <button
+          type="submit"
+          class="w-full rounded-xl bg-brand px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900"
+        >
+          Daftar Sekarang
+        </button>
+      </form>
+    </main>
+  </div>
+
+  <script>
+    const htmlEl = document.documentElement;
+    const toggleBtn = document.getElementById("theme-toggle");
+    const syncLabel = () => {
+      toggleBtn.textContent = htmlEl.classList.contains("dark") ? "Mode Terang" : "Mode Gelap";
+    };
+    toggleBtn.addEventListener("click", () => {
+      htmlEl.classList.toggle("dark");
+      syncLabel();
+    });
+    syncLabel();
+  </script>
+</body>
+</html>
