@@ -1,0 +1,20 @@
+[
+  {
+    "id": "kontak-1",
+    "nama": "Benny Chandra Saputra",
+    "email": "benny.chandra@unama.ac.id",
+    "kategori": "Mahasiswa"
+  },
+  {
+    "id": "kontak-2",
+    "nama": "Dicky Pratama",
+    "email": "dicky.mentor@unama.ac.id",
+    "kategori": "Mentor"
+  },
+  {
+    "id": "kontak-3",
+    "nama": "Siti Rahmawati",
+    "email": "siti.rahmawati@unama.ac.id",
+    "kategori": "Dosen"
+  }
+]
